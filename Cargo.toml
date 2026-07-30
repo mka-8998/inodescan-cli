@@ -1,0 +1,9 @@
+[package]
+name = "inodescan-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bram Hofmann"]
+description = "Report regular files that share an inode beneath a directory tree."
+license = "MIT"
+
+[dependencies]
